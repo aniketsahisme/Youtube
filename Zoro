@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roronoa Zoro | The Greatest Swordsman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Cinzel', serif; }
+        .sword-slash { clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+    </style>
+</head>
+<body class="bg-stone-950 text-stone-200">
+
+    <!-- Hero Section -->
+    <header class="h-screen flex flex-col justify-center items-center text-center p-6 border-b border-stone-800">
+        <h1 class="text-6xl md:text-9xl font-serif text-emerald-600 mb-4">RORONOA ZORO</h1>
+        <p class="text-xl uppercase tracking-widest text-stone-400">"The world's greatest swordsman in the making."</p>
+        <a href="#about" class="mt-10 border border-emerald-700 px-8 py-3 hover:bg-emerald-900 transition">Enter the Path</a>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="max-w-4xl mx-auto py-20 px-6">
+        <h2 class="text-4xl font-serif mb-8 border-l-4 border-emerald-600 pl-4">Bushido</h2>
+        <p class="text-lg leading-relaxed text-stone-400">
+            A man who lives by the code of the sword. From the dojo in Shimotsuki Village to the battlefields of Wano, every strike is a vow to the fallen. Loyalty, discipline, and the pursuit of strength.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="bg-stone-900 py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-serif mb-12 text-center">Santōryū Mastery</h2>
+            <div class="space-y-6">
+                <div>
+                    <div class="flex justify-between mb-1"><span>Strength</span><span>98%</span></div>
+                    <div class="h-2 bg-stone-800"><div class="h-full bg-emerald-600 w-[98%]"></div></div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-1"><span>Endurance</span><span>100%</span></div>
+                    <div class="h-2 bg-stone-800"><div class="h-full bg-emerald-600 w-full"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Easter Egg -->
+    <footer class="py-20 text-center" x-data="{ lost: false }">
+        <button 
+            @click="lost = true" 
+            class="text-sm uppercase tracking-tighter text-stone-600 hover:text-emerald-500 transition"
+        >
+            <span x-show="!lost">Need Directions?</span>
+            <span x-show="lost">Wait, where am I? (Error 404: Navigation Failed)</span>
+        </button>
+        
+        <div x-show="lost" class="mt-4 p-4 border border-red-900 text-red-500 max-w-xs mx-auto text-xs">
+            "I could have sworn the entrance was the other way..."
+        </div>
+    </footer>
+
+</body>
+</html>
